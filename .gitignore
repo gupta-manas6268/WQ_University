@@ -1,0 +1,11 @@
+# databases and large data
+*.sqlite
+Data Science/Week-4/data/building_damage.csv
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# secrets
+.env
